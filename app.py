@@ -1,3 +1,4 @@
+# KR2: Drozhzhin
 import os
 import socket
 
